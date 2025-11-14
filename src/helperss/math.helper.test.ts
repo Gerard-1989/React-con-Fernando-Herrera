@@ -2,7 +2,7 @@
 import { describe, expect, test } from "vitest";
 
 // 🔹 Importamos la función 'add' que queremos probar (desde nuestro archivo math.helper)
-import { add, multiply, subtract } from "./math.helper";
+import { add, divide, multiply, subtract } from "./math.helper";
 
 
 
@@ -53,7 +53,18 @@ describe("multiplicacion", () => {
 
         expect(result).toBe(a * b);
     });
-});
+    describe("dividir", () => {
+        test("el resultado deberia ser 4", () => {
+            const a = 20;
+            const b = 5;
 
+            const result = divide(a, b);
+
+            console.log({ result });
+
+            expect(result).toBe(a / b);
+        });
+    });
+});
 
 //https://testing-library.com/
